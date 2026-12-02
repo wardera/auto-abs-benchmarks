@@ -7,7 +7,7 @@
     }
   ],
   "subtitle": "Normalized 2017-2026 prime/subprime auto loan delinquency, 50-state table, quarterly vintage loss-to-liquidation, and SEC Schedule AL schema from 20 auto ABS issuers.",
-  "description": "Public aggregate benchmarks for U.S. auto loan asset-backed securities (ABS) parsed from SEC Form ABS-EE (Regulation AB-II Schedule AL) filings across 20 tracked issuer families (7.49M active loans, $143.5B active balance as of September 2026). Maintained by LoanTape (https://loantapedata.com).",
+  "description": "Public aggregate benchmarks for U.S. auto loan asset-backed securities (ABS) parsed from SEC Form ABS-EE (Regulation AB-II Schedule AL) filings across 20 tracked issuer families (complete cutoff September 2026). Maintained by LoanTape (https://loantapedata.com).",
   "keywords": [
     "finance",
     "economics",
