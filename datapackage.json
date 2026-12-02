@@ -1,0 +1,45 @@
+{
+  "name": "us-auto-abs-public-credit-benchmarks",
+  "title": "U.S. Auto ABS Public Credit Benchmarks (SEC Form ABS-EE)",
+  "homepage": "https://loantapedata.com/auto-abs-performance/",
+  "version": "2026.09",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LoanTape (normalized from SEC Form ABS-EE / Reg AB-II Schedule AL filings)",
+      "path": "https://loantapedata.com/abs-ee-data/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "monthly_prime_subprime_delinquency",
+      "path": "monthly_prime_subprime_delinquency.csv",
+      "format": "csv",
+      "description": "Monthly balance-weighted 30+ and 60+ DPD delinquency by credit segment (2017-01 to 2026-09)."
+    },
+    {
+      "name": "state_auto_delinquency_202609",
+      "path": "state_auto_delinquency_202609.csv",
+      "format": "csv",
+      "description": "Complete 20-issuer September 2026 auto loan delinquency snapshot across all 50 U.S. states and DC."
+    },
+    {
+      "name": "quarterly_vintage_ltl_202609",
+      "path": "quarterly_vintage_ltl_202609.csv",
+      "format": "csv",
+      "description": "Governed quarterly Loss-to-Liquidation, CGL, CNL, and recovery rates by credit tier and MOB (excl. Mercedes-Benz)."
+    },
+    {
+      "name": "sec_schedule_al_field_dictionary",
+      "path": "sec_schedule_al_field_dictionary.csv",
+      "format": "csv",
+      "description": "All 72 official SEC Form ABS-EE Schedule AL auto-loan XML variables plus common non-official search aliases."
+    }
+  ]
+}

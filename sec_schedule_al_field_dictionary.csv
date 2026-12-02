@@ -1,0 +1,77 @@
+field_name,category,schema_status,description,loantape_normalization_note
+assetTypeNumber,Identification,Official SEC Schedule AL,Item 1(a)(1) asset type identifier,asset_type_number
+assetNumber,Identification,Official SEC Schedule AL,Unique loan identifier within the securitization trust,asset_number
+reportingPeriodBeginningDate,Reporting Period,Official SEC Schedule AL,Start date of the monthly reporting period,reporting_period_beginning_date
+reportingPeriodEndingDate,Reporting Period,Official SEC Schedule AL,End date of the monthly reporting period,reporting_period_ending_date
+originatorName,Origination,Official SEC Schedule AL,Named entity that originated the loan,originator_name
+originationDate,Origination,Official SEC Schedule AL,Loan origination month/year,origination_date (resolved across restated filings)
+originalLoanAmount,Origination,Official SEC Schedule AL,Original principal balance financed,original_loan_amount
+originalLoanTerm,Origination,Official SEC Schedule AL,Original scheduled loan term in months,original_loan_term
+loanMaturityDate,Origination,Official SEC Schedule AL,Scheduled final maturity month/year,maturity_date
+originalInterestRatePercentage,Origination,Official SEC Schedule AL,Contract APR / coupon at origination,original_interest_rate_percentage
+interestCalculationTypeCode,Origination,Official SEC Schedule AL,Simple interest vs precomputed interest code,interest_calculation_type_code
+originalInterestRateTypeCode,Origination,Official SEC Schedule AL,Fixed vs adjustable rate code,original_interest_rate_type_code
+originalInterestOnlyTermNumber,Origination,Official SEC Schedule AL,Number of interest-only periods at origination (if any),stored as raw SEC field
+originalFirstPaymentDate,Origination,Official SEC Schedule AL,Scheduled date of first payment,original_first_payment_date
+underwritingIndicator,Origination,Official SEC Schedule AL,Whether the loan met standard underwriting guidelines,underwriting_indicator
+gracePeriodNumber,Origination,Official SEC Schedule AL,Number of grace periods before first payment,grace_period_number
+paymentTypeCode,Origination,Official SEC Schedule AL,"Scheduled payment frequency code (e.g. monthly, biweekly)",payment_type_code
+subvented,Origination,Official SEC Schedule AL,Manufacturer or dealer rate/cash subvention code,subvented
+vehicleManufacturerName,Vehicle Collateral,Official SEC Schedule AL,Vehicle manufacturer / make name,vehicle_make (normalized canonical make)
+vehicleModelName,Vehicle Collateral,Official SEC Schedule AL,Vehicle model name,vehicle_model
+vehicleNewUsedCode,Vehicle Collateral,Official SEC Schedule AL,New vs used vehicle indicator code,vehicle_new_used_code
+vehicleModelYear,Vehicle Collateral,Official SEC Schedule AL,Vehicle model year,vehicle_model_year
+vehicleTypeCode,Vehicle Collateral,Official SEC Schedule AL,"Vehicle body type code (Car, Truck, SUV, etc.)",vehicle_type_code
+vehicleValueAmount,Vehicle Collateral,Official SEC Schedule AL,Vehicle valuation at origination (MSRP / wholesale / retail),vehicle_value_amount (resolved across restated filings)
+vehicleValueSourceCode,Vehicle Collateral,Official SEC Schedule AL,"Source of vehicle valuation (Invoice, MSRP, Kelley Blue Book, NADA, etc.)",vehicle_value_source_code
+obligorCreditScoreType,Borrower,Official SEC Schedule AL,"Credit bureau / scoring model name (e.g. FICO, VantageScore)",obligor_credit_score_type
+obligorCreditScore,Borrower,Official SEC Schedule AL,Primary borrower credit score at origination,"obligor_credit_score (resolved; Prime 660+, Subprime <660)"
+obligorIncomeVerificationLevelCode,Borrower,Official SEC Schedule AL,"Degree of borrower income verification (not stated, stated, verified)",obligor_income_verification_level
+obligorEmploymentVerificationCode,Borrower,Official SEC Schedule AL,Degree of borrower employment verification,obligor_employment_verification_code
+coObligorIndicator,Borrower,Official SEC Schedule AL,Whether a co-borrower / co-signer is on the contract,co_obligor_indicator
+paymentToIncomePercentage,Borrower,Official SEC Schedule AL,Scheduled monthly payment divided by gross monthly income,payment_to_income_percentage (normalized to pct points)
+obligorGeographicLocation,Borrower,Official SEC Schedule AL,Two-letter U.S. state / territory code of borrower,geographic_location
+assetAddedIndicator,Reporting Period,Official SEC Schedule AL,Whether the loan was added to the trust during the period,asset_added_indicator
+remainingTermToMaturityNumber,Reporting Period,Official SEC Schedule AL,Remaining scheduled months to maturity,remaining_term_to_maturity_number
+reportingPeriodModificationIndicator,Modification,Official SEC Schedule AL,Whether the loan was modified during the reporting period,modification_indicator
+servicingAdvanceMethodCode,Servicing,Official SEC Schedule AL,Servicer advancing method code,servicer_advancing_method
+reportingPeriodBeginningLoanBalanceAmount,Reporting Period,Official SEC Schedule AL,Principal balance at start of reporting period,reporting_period_beginning_loan_balance_amount
+nextReportingPeriodPaymentAmountDue,Cash Flow,Official SEC Schedule AL,Payment amount due in the next reporting period,part of scheduled-payment normalization
+reportingPeriodInterestRatePercentage,Reporting Period,Official SEC Schedule AL,Active interest rate during the reporting period,current_interest_rate_percentage
+nextInterestRatePercentage,Reporting Period,Official SEC Schedule AL,Scheduled interest rate for the next reporting period,stored as raw SEC field
+servicingFeePercentage,Servicing,Official SEC Schedule AL,Percentage servicing fee rate,servicing_fee_percentage
+servicingFlatFeeAmount,Servicing,Official SEC Schedule AL,Flat dollar servicing fee,stored as raw SEC field
+otherServicerFeeRetainedByServicer,Servicing,Official SEC Schedule AL,Other fees retained by the servicer,stored as raw SEC field
+otherAssessedUncollectedServicerFeeAmount,Servicing,Official SEC Schedule AL,Assessed but uncollected servicer fees,other_assessed_uncollected_servicer_fee_amount
+scheduledInterestAmount,Cash Flow,Official SEC Schedule AL,Scheduled interest due in the period,scheduled_interest_amount
+scheduledPrincipalAmount,Cash Flow,Official SEC Schedule AL,Scheduled principal due in the period,scheduled_principal_amount
+otherPrincipalAdjustmentAmount,Cash Flow,Official SEC Schedule AL,Principal adjustments outside scheduled cash,other_principal_adjustment_amount
+reportingPeriodActualEndBalanceAmount,Reporting Period,Official SEC Schedule AL,Actual ending principal balance at period close,current_loan_balance_amount
+reportingPeriodScheduledPaymentAmount,Cash Flow,Official SEC Schedule AL,Scheduled payment amount for the current period,part of scheduled-payment normalization
+totalActualAmountPaid,Cash Flow,Official SEC Schedule AL,Total actual cash collected from borrower in period,total_actual_paid_amount
+actualInterestCollectedAmount,Cash Flow,Official SEC Schedule AL,Actual interest cash collected in period,actual_interest_collected_amount
+actualPrincipalCollectedAmount,Cash Flow,Official SEC Schedule AL,Actual principal cash collected in period,actual_principal_collected_amount
+actualOtherCollectedAmount,Cash Flow,Official SEC Schedule AL,"Other cash collected in period (fees, late charges)",actual_other_collected_amount
+servicerAdvancedAmount,Servicing,Official SEC Schedule AL,Amount advanced by the servicer in period,stored as raw SEC field
+interestPaidThroughDate,Reporting Period,Official SEC Schedule AL,Date through which interest has been paid,stored as raw SEC field
+zeroBalanceEffectiveDate,Lifecycle & Loss,Official SEC Schedule AL,Month in which loan reached zero balance,zero_balance_effective_date
+zeroBalanceCode,Lifecycle & Loss,Official SEC Schedule AL,"Reason code for zero balance (prepaid, repurchased, charged-off, liquidated)",zero_balance_code
+currentDelinquencyStatus,Reporting Period,Official SEC Schedule AL,Days past due count / delinquency status at period close,current_delinquency_status
+primaryLoanServicerName,Servicing,Official SEC Schedule AL,Name of primary loan servicer,primary_loan_servicer_name
+mostRecentServicingTransferReceivedDate,Servicing,Official SEC Schedule AL,Most recent servicing transfer effective date,stored as raw SEC field
+assetSubjectDemandIndicator,Repurchase,Official SEC Schedule AL,Whether loan is subject to a repurchase/replacement demand,stored as raw SEC field
+assetSubjectDemandStatusCode,Repurchase,Official SEC Schedule AL,Status code of repurchase/replacement demand,stored as raw SEC field
+repurchaseAmount,Repurchase,Official SEC Schedule AL,Dollar amount paid to repurchase the asset,repurchase_amount
+demandResolutionDate,Repurchase,Official SEC Schedule AL,Date repurchase demand was resolved,stored as raw SEC field
+repurchaserName,Repurchase,Official SEC Schedule AL,Entity that repurchased the loan,stored as raw SEC field
+repurchaseReplacementReasonCode,Repurchase,Official SEC Schedule AL,Reason code for repurchase or replacement,stored as raw SEC field
+chargedoffPrincipalAmount,Lifecycle & Loss,Official SEC Schedule AL,Principal charged off during the reporting period,chargedoff_principal_amount (governed first-charge-off exposure)
+recoveredAmount,Lifecycle & Loss,Official SEC Schedule AL,Recoveries received during the reporting period (post-charge-off/repo),recovered_amount
+modificationTypeCode,Modification,Official SEC Schedule AL,Modification type code (includes Forbearance in ABS v3.1),modification_type_code
+paymentExtendedNumber,Modification,Official SEC Schedule AL,Number of monthly payments extended during modification,payment_extended_number
+repossessedIndicator,Lifecycle & Loss,Official SEC Schedule AL,Whether the collateral vehicle was repossessed,repossession_indicator
+repossessedProceedsAmount,Lifecycle & Loss,Official SEC Schedule AL,Net or gross auction proceeds from repossessed collateral,repossessed_proceeds_amount
+loanToValueRatio,Derived (Not in XSD),Common Search Alias,Not an official SEC XSD element; derived as originalLoanAmount / vehicleValueAmount,original_ltv (LoanTape derived)
+chargeoffDate,Derived (Not in XSD),Common Search Alias,Not an official SEC XSD element; inferred from first chargedoffPrincipalAmount > 0 or zeroBalanceEffectiveDate,first_chargeoff_month (LoanTape derived)
+extensionIndicator,Derived (Not in XSD),Common Search Alias,Not an official SEC XSD element; derived from paymentExtendedNumber > 0 or modificationTypeCode,extension_event (LoanTape derived)
+forbearanceIndicator,Derived (Not in XSD),Common Search Alias,Not a standalone SEC XSD element; Forbearance is an enum value inside modificationTypeCode (ABS v3.1),modification_type_code = Forbearance
