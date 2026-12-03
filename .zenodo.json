@@ -1,0 +1,36 @@
+{
+  "title": "U.S. Auto ABS Public Credit Benchmarks (SEC Form ABS-EE)",
+  "upload_type": "dataset",
+  "description": "Normalized aggregate benchmarks for U.S. public auto loan asset-backed securities (ABS) parsed from SEC Form ABS-EE (Regulation AB-II Schedule AL) monthly loan-level filings across 20 tracked issuer families (complete cutoff September 2026; 7.49M active loans, $143.5B active balance; auto loans only, leases excluded). Includes monthly prime vs. subprime 30+ and 60+ DPD time series (2017-01 to 2026-09), a complete 50-state + DC delinquency table, governed quarterly vintage Loss-to-Liquidation / CNL / recovery curves (excluding gross-only Mercedes-Benz), and a 72-element SEC Schedule AL auto-loan XML variable dictionary. Maintained by LoanTape (https://loantapedata.com).",
+  "creators": [
+    {
+      "name": "Warden, Russell",
+      "affiliation": "LoanTape (https://loantapedata.com)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "auto ABS",
+    "SEC Form ABS-EE",
+    "Regulation AB-II",
+    "Schedule AL",
+    "auto loan delinquency",
+    "subprime auto loans",
+    "loss to liquidation",
+    "consumer credit",
+    "asset-backed securities",
+    "LoanTape"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://loantapedata.com/auto-abs-performance/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://loantapedata.com/abs-ee-data/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
