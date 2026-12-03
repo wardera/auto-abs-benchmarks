@@ -1,20 +1,18 @@
 {
-  "title": "U.S. Auto ABS Public Credit Benchmarks (SEC Form ABS-EE)",
-  "id": "loantapedata/us-auto-abs-credit-benchmarks",
+  "title": "U.S. Auto ABS Credit Benchmarks (SEC ABS-EE)",
+  "id": "russwarden/us-auto-abs-credit-benchmarks",
   "licenses": [
     {
       "name": "CC-BY-SA-4.0"
     }
   ],
-  "subtitle": "Normalized 2017-2026 prime/subprime auto loan delinquency, 50-state table, quarterly vintage loss-to-liquidation, and SEC Schedule AL schema from 20 auto ABS issuers.",
-  "description": "Public aggregate benchmarks for U.S. auto loan asset-backed securities (ABS) parsed from SEC Form ABS-EE (Regulation AB-II Schedule AL) filings across 20 tracked issuer families (complete cutoff September 2026). Maintained by LoanTape (https://loantapedata.com).",
+  "subtitle": "2017-2026 prime & subprime auto loan delinquency, 50-state & vintage tables",
+  "description": "Clean, normalized aggregate benchmarks for U.S. public auto loan asset-backed securities (ABS), parsed from **SEC Form ABS-EE (Regulation AB-II Schedule AL)** monthly loan-level filings across **20 tracked issuer families** (complete cutoff September 2026: 7.49M active auto loans, $143.5B active balance; auto loans only, leases excluded).\n\nMaintained by **[LoanTape](https://loantapedata.com)** \u2014 live performance tracker at https://loantapedata.com/auto-abs-performance/ and full SEC Form ABS-EE schema catalog at https://loantapedata.com/abs-ee-data/.\n\n### Files Included\n- `monthly_prime_subprime_delinquency.csv` \u2014 Monthly balance-weighted 30+ and 60+ DPD delinquency by credit tier (`All`, `Prime` 660+ FICO, `Subprime` <660 FICO, `Unscored`) from `2017-01` through `2026-09`. September 2026: **6.35%** all loans, **1.67%** prime, **17.70%** subprime.\n- `state_auto_delinquency_202609.csv` \u2014 All 50 U.S. states + DC September 2026 complete 20-issuer snapshot (active balance, headline 30+/60+ DPD, subprime share, subprime 30+/60+ DPD, prime 30+ DPD, YoY pp change).\n- `quarterly_vintage_ltl_202609.csv` \u2014 Governed quarterly Loss-to-Liquidation, Cumulative Gross Loss, Cumulative Net Loss, and Recovery Rate by credit segment and MOB (2017 Q1\u20132025 Q3, excluding gross-only Mercedes-Benz).\n- `sec_schedule_al_field_dictionary.csv` \u2014 All 72 official SEC ABS v3.1 Schedule AL auto-loan XML elements plus common non-official search aliases.\n\n### Links & Permanent Citation\n- **Live Auto ABS Performance Tracker:** https://loantapedata.com/auto-abs-performance/\n- **GitHub Repository:** https://github.com/wardera/auto-abs-benchmarks\n- **Permanent Zenodo DOI:** https://zenodo.org/records/24777313 (`10.5281/zenodo.24777313`)\n- **Research Blog:** https://loantapedata.com/blog\n",
   "keywords": [
     "finance",
     "economics",
-    "credit",
-    "automotive",
-    "time series analysis",
-    "sec filings",
-    "abs-ee"
+    "business",
+    "automobiles and vehicles",
+    "time series analysis"
   ]
 }
